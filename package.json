@@ -15,7 +15,7 @@
     "express": "^4.21.2"
   },
   "devDependencies": {
-    "lighthouse": "^13.0.3",
+    "lighthouse": "^13.8.0",
     "playwright-core": "^1.58.2",
     "svgo": "^4.0.0"
   }
